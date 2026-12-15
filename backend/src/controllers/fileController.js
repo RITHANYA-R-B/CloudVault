@@ -180,7 +180,7 @@ exports.getReplicationStatus = async (req, res) => {
       })
     );
 
-    // Check destination bucket in US East
+    // Check destination bucket in Singapore
     let destinationResult = null;
 
     try {
